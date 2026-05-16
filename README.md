@@ -4,6 +4,8 @@ Idea
 A polished developer/agency portfolio built with React + TypeScript and Vite, focused on an immersive, interactive front page. It combines traditional marketing sections (Hero, About, Services, Portfolio, Contact) with subtle 3D/canvas visuals and micro-interactions to highlight design and front-end craftsmanship.
 Features
 
+//////////////
+
 Hero section with attention-grabbing visuals and call-to-action.
 About, Services, Portfolio and Contact sections for content and leads.
 Interactive 3D canvas element (Earth) for visual interest and brand flair.
